@@ -1,0 +1,24 @@
+name: Instalador Mac
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - name: Compilar e gerar o instalador
+        run: bash ./COMPILAR_MAC.command
+      - name: Instalar e validar o Audio Unit
+        run: |
+          sudo installer -pkg "Instalador/Monster Time Warp v1.0.1 Mac.pkg" -target /
+          ls -d "/Library/Audio/Plug-Ins/VST3/Monster Time Warp.vst3" "/Library/Audio/Plug-Ins/Components/Monster Time Warp.component" "/Applications/Monster Time Warp.app"
+          killall -9 AudioComponentRegistrar || true
+          sleep 3
+          auval -v aufx MTWp MnSB || echo "::warning::O auval apontou um problema no Audio Unit. Mande o log no chat."
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Monster-Time-Warp-Mac
+          path: Instalador/*.pkg
+          if-no-files-found: error

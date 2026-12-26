@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="1">
+    <title>Monster Time Warp</title>
+    <options customize="never" require-scripts="false" hostArchitectures="arm64,x86_64"/>
+    <domains enable_localSystem="true" enable_currentUserHome="false" enable_anywhere="false"/>
+    <volume-check><allowed-os-versions><os-version min="11.0"/></allowed-os-versions></volume-check>
+    <choices-outline><line choice="tudo"/></choices-outline>
+    <choice id="tudo" title="Monster Time Warp"><pkg-ref id="com.monstersoundbr.timewarp.pkg"/></choice>
+    <pkg-ref id="com.monstersoundbr.timewarp.pkg" version="1.0.1">MonsterTimeWarp.pkg</pkg-ref>
+</installer-gui-script>

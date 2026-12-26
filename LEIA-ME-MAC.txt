@@ -1,0 +1,18 @@
+MONSTER TIME WARP para Mac - Monster Sound BR
+VST3 + AU + programa avulso. Chip Apple (M1 em diante) e Intel. macOS 11 ou mais novo.
+
+PELO WINDOWS (sem ter Mac)
+  1. Extraia o zip inteiro e de dois cliques em ENVIAR_DO_WINDOWS.bat.
+  2. Siga os passos da tela. O GitHub compila num Mac de verdade.
+  3. Quando ficar verde, baixe Monster-Time-Warp-Mac em Artifacts.
+     Dentro vem o instalador .pkg.
+
+EM UM MAC
+  1. Abra o Terminal, digite  bash  e um espaco.
+  2. Arraste COMPILAR_MAC.command para a janela e aperte Enter.
+  3. O instalador sai na pasta Instalador.
+
+INSTALAR O .pkg
+  Sem conta paga da Apple, o Mac bloqueia na primeira vez. Tente abrir, depois va em
+  Ajustes do Sistema > Privacidade e Seguranca > Abrir Mesmo Assim.
+  Depois, no Ableton: Settings > Plug-Ins > Rescan.
